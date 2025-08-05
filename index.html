@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Quiz App - CODTECH</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ <div class="container">
+
+  <header>
+    <img src="image.png" alt="CODTECH Logo">
+    <h1>CODTECH Interactive Quiz</h1>
+  </header>
+
+  <form id="quizForm">
+
+    <div class="question">
+      <h3>1. What does HTML stand for?</h3>
+      <div class="options">
+        <label><input type="radio" name="q1" value="correct"> Hyper Text Markup Language</label>
+        <label><input type="radio" name="q1" value="wrong"> Hyperlinks and Text Markup Language</label>
+        <label><input type="radio" name="q1" value="wrong"> Home Tool Markup Language</label>
+      </div>
+      <div class="feedback" id="feedback1"></div>
+    </div>
+
+    <div class="question">
+      <h3>2. What is the correct syntax for referring to an external script called "script.js"?</h3>
+      <div class="options">
+        <label><input type="radio" name="q2" value="correct">&lt;script src="script.js"&gt;</label>
+        <label><input type="radio" name="q2" value="wrong">&lt;script href="script.js"&gt;</label>
+        <label><input type="radio" name="q2" value="wrong">&lt;script ref="script.js"&gt;</label>
+      </div>
+      <div class="feedback" id="feedback2"></div>
+    </div>
+
+    <div class="question">
+      <h3>3. Inside which HTML element do we put the JavaScript?</h3>
+      <div class="options">
+        <label><input type="radio" name="q3" value="correct">&lt;script&gt;</label>
+        <label><input type="radio" name="q3" value="wrong">&lt;js&gt;</label>
+        <label><input type="radio" name="q3" value="wrong">&lt;javascript&gt;</label>
+      </div>
+      <div class="feedback" id="feedback3"></div>
+    </div>
+
+    <button type="button" onclick="submitQuiz()">Submit</button>
+
+    <div id="score"></div>
+
+  </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
